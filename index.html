@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff1f5">
+  <title>For Ananya ♡</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&family=Playfair+Display:wght@500;600;700&display=swap');
+    :root{--pink:#f6b8ca;--rose:#d96b91;--ink:#59434c;--cream:#fffaf6;--lav:#e9ddfa;--yellow:#fff0b8;--mint:#d8eee2}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background-color:#fff7f8;background-image:radial-gradient(#eab8c7 1px,transparent 1px);background-size:20px 20px}
+    a{color:inherit;text-decoration:none} button{font:inherit}
+    .wrap{width:min(1080px,92%);margin:auto}
+    .topbar{display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:12px}
+    .logo{font-family:Pacifico,cursive;color:var(--rose);font-size:1.25rem}
+    .nav{display:flex;gap:18px;font-size:.88rem;color:#886c77}.nav a:hover{color:var(--rose)}
+    .hero{position:relative;min-height:590px;display:grid;place-items:center;text-align:center;padding:55px 15px 75px}
+    .hero-card{position:relative;max-width:720px;background:rgba(255,250,246,.92);border:2px solid white;border-radius:28px;padding:58px 30px 48px;box-shadow:0 14px 45px #b96e8420;transform:rotate(-1deg)}
+    .eyebrow{letter-spacing:.16em;text-transform:uppercase;font-size:.72rem;color:#b7798d;font-weight:700}
+    h1{font:clamp(3rem,9vw,6rem)/1.08 Pacifico,cursive;color:var(--rose);margin:15px 0}
+    .hero p{font:clamp(1.05rem,2.5vw,1.3rem)/1.7 'Playfair Display',serif;margin:10px auto;max-width:530px}
+    .pill{display:inline-block;background:var(--yellow);padding:8px 15px;border-radius:999px;font-size:.8rem;transform:rotate(2deg);margin-top:18px}
+    .sticker{position:absolute;font-size:2.3rem;filter:drop-shadow(0 4px 2px #8e52621c);animation:float 3.5s ease-in-out infinite}
+    .s1{top:8%;left:8%;transform:rotate(-15deg)}.s2{right:7%;top:14%;animation-delay:.8s}.s3{bottom:10%;left:12%;animation-delay:1.4s}.s4{right:10%;bottom:8%;animation-delay:.4s}
+    @keyframes float{50%{translate:0 -10px;rotate:8deg}}
+    section{padding:55px 0}.section-title{text-align:center;font:clamp(2rem,5vw,3rem) 'Pacifico',cursive;color:var(--rose);margin:0 0 10px}
+    .sub{text-align:center;color:#927984;margin:0 auto 30px;max-width:560px;line-height:1.6}
+    .paper{background:var(--cream);border:2px solid white;border-radius:22px;box-shadow:0 10px 30px #9b637014;padding:28px}
+    .letter-wrap{max-width:760px;margin:auto;position:relative}
+    .letter{background:#fffdf8;border:1px dashed #e6b7c5;border-radius:16px;padding:28px 30px;line-height:1.85;white-space:pre-line}
+    .letter h3{font:1.7rem 'Playfair Display',serif;color:#b65e7c;margin:0 0 12px}
+    .letter p{margin:0 0 14px}
+    .open-btn,.small-btn{border:0;border-radius:999px;background:var(--rose);color:white;padding:13px 22px;cursor:pointer;box-shadow:0 5px 0 #b65377;transition:.2s}
+    .open-btn:hover,.small-btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 #b65377}
+    .letter-hidden{display:none}.letter-hidden.show{display:block;animation:pop .5s ease}
+    @keyframes pop{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    .timeline{max-width:760px;margin:auto;display:grid;gap:15px}
+    .memory{display:grid;grid-template-columns:105px 1fr;gap:17px;align-items:center;background:#fffdf9;border:2px solid white;border-radius:18px;padding:17px;box-shadow:0 7px 22px #9b637012}
+    .date{background:var(--lav);border-radius:13px;padding:13px 8px;text-align:center;font-weight:700;color:#80649c;font-size:.85rem}
+    .memory:nth-child(2) .date{background:var(--yellow);color:#987b37}.memory:nth-child(3) .date{background:var(--mint);color:#527f69}
+    .memory h3{font:1.2rem 'Playfair Display',serif;margin:0 0 5px}.memory p{margin:0;color:#806d75;line-height:1.55;font-size:.93rem}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .photo{min-height:230px;border:7px solid white;border-bottom-width:25px;border-radius:5px;box-shadow:0 8px 20px #86546820;transform:rotate(-2deg);overflow:hidden;background:linear-gradient(135deg,#f8c9d7,#f9e8ed);display:grid;place-items:center;text-align:center;padding:12px;color:#986b7b}
+    .photo:nth-child(2){transform:rotate(2deg);background:linear-gradient(135deg,#e9ddfa,#fff0dc)}.photo:nth-child(3){background:linear-gradient(135deg,#d8eee2,#fff0f4);transform:rotate(-1deg)}
+    .photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.photo{position:relative}
+    .photo span{font-size:.9rem;max-width:180px}.photo .emoji{font-size:2rem;display:block;margin-bottom:7px}
+    .reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+    .reason{padding:20px 16px;border-radius:17px;background:#fff;border:2px solid white;text-align:center;box-shadow:0 7px 18px #9b637012;line-height:1.5}
+    .reason:nth-child(3n+1){background:#fff0f4}.reason:nth-child(3n+2){background:#f5efff}.reason:nth-child(3n){background:#fff8df}
+    .reason b{display:block;font-size:1.5rem;margin-bottom:8px}
+    .final-card{max-width:680px;margin:auto;text-align:center;background:#fffaf6;border:2px dashed #e7a9bd;border-radius:25px;padding:35px 25px}
+    .final-card p{font:1.25rem/1.7 'Playfair Display',serif}
+    footer{text-align:center;padding:30px 10px 45px;color:#a0808b;font-size:.85rem}
+    .heart{position:fixed;pointer-events:none;z-index:20;animation:rise 1.8s ease-out forwards;font-size:20px}
+    @keyframes rise{to{transform:translateY(-130px) rotate(25deg);opacity:0}}
+    @media(max-width:650px){.nav{gap:10px;font-size:.76rem}.hero{min-height:510px}.hero-card{padding:48px 19px}.gallery{grid-template-columns:1fr 1fr}.photo{min-height:190px}.photo:last-child{grid-column:1/-1;min-height:160px}.reasons{grid-template-columns:1fr 1fr}.memory{grid-template-columns:78px 1fr;padding:12px;gap:12px}.date{font-size:.75rem}.paper{padding:17px}}
+    @media(max-width:390px){.nav{gap:7px}.nav a{font-size:.7rem}.reasons{grid-template-columns:1fr}}
+    .photo img {
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                  border-radius: inherit;
+                  display: block;
+                }
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="logo" href="#home">a little something ♡</a>
+    <nav class="nav"><a href="#letter">Letter</a><a href="#memories">Memories</a><a href="#gallery">Photos</a><a href="#reasons">Reasons</a></nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <span class="sticker s1">🌷</span><span class="sticker s2">💌</span><span class="sticker s3">🧸</span><span class="sticker s4">⭐</span>
+      <div class="hero-card">
+        <div class="eyebrow">a tiny corner of the internet, made for you</div>
+        <h1>Hi, Ananya!</h1>
+        <p>For my favourite and most beautiful bauni ♡</p>
+        <span class="pill">made with a whole lot of love & a little bit of HTML</span>
+      </div>
+    </section>
+
+    <section id="letter">
+      <div class="wrap">
+        <h2 class="section-title">A letter for you</h2>
+        <p class="sub">A little note, tucked into this tiny scrapbook. Open whenever you need a smile.</p>
+        <div class="letter-wrap paper" style="text-align:center">
+          <div style="font-size:2.5rem;margin-bottom:12px">✉️</div>
+          <button class="open-btn" id="openLetter">Open your letter ♡</button>
+          <div class="letter-hidden" id="letterContent" style="margin-top:22px;text-align:left">
+            <div class="letter">
+              <h3>Dear Ananya,</h3>
+              <p>I'm not always the best at putting everything into words, so I made you a little website instead. And honestly, words could never describe how beautiful you are or how much I love you.</p>
+              <p>You make me feel so loved. I never thought I'd get to experience this kind of love, but thanks to you, I get to know what it feels like. And babby, no one could ever replace you.</p>
+              <p>Thank you for always being by my side. I hope this makes you smile, even just a little. And whenever you come back here, I hope you remember that you'll always be loved by me.</p>
+              <p>Yours, with lots of love,<br><strong>your gay bf (jk, your loverr) ♡</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="song">
+      <div class="wrap">
+        <h2 class="section-title">Our little soundtrack</h2>
+        <p class="sub">A song for you, baunii ♡</p>
+
+        <div class="paper" style="max-width:760px;margin:auto;text-align:center">
+          <div style="font-size:2rem">🎧🌷</div>
+
+            <audio id="loveSong" preload="auto" loop>
+              <source src="song/song.mp3" type="audio/mpeg">
+            </audio>
+
+          <p>Kinna Sona ♡</p>
+        </div>
+      </div>
+    </section>
+    <section id="memories">
+      <div class="wrap">
+        <h2 class="section-title">Our little timeline</h2>
+        <p class="sub">From little beginnings to memories I'll always keep. ♡</p>
+
+        <div class="timeline">
+
+          <article class="memory">
+            <div class="date">THE<br>BEGINNING</div>
+            <div>
+              <h3>You liked me first ✨</h3>
+              <p>
+                Funny how our story began. You liked me first, but back then
+                I had feelings for someone else, so I didn't realise what
+                I might be missing. Little did I know that things would
+                eventually change, and I'd start falling for you too. ♡
+              </p>
+            </div>
+          </article>
+
+          <article class="memory">
+            <div class="date">20<br>OCTOBER<br>2026</div>
+            <div>
+              <h3>The day we became us ❤️</h3>
+              <p>
+                After everything, we finally became a couple on 20th October.
+                A date that turned into one of my favourite memories,
+                because that's when our little story became ours.
+              </p>
+            </div>
+          </article>
+
+          <article class="memory">
+            <div class="date">LITTLE<br>MOMENTS</div>
+            <div>
+              <h3>Things I'll always miss 🌷</h3>
+              <p>
+                Our everyday conversations at school, those little moments
+                of eye contact from different vans, and all the tiny things
+                that made ordinary days special. We may not get to share
+                those moments every day anymore, especially with me changing
+                schools, but I'll always cherish them. Distance won't change
+                how special you are to me. ♡
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h2 class="section-title">A page of us</h2>
+        <p class="sub">Little moments, forever memories. ♡</p>
+
+        <div class="gallery">
+          <div class="photo">
+            <img src="images/photo1.jpeg" alt="Our memory">
+          </div>
+          <div class="photo">
+            <img src="images/photo2.jpeg" alt="Our memory">
+          </div>
+          <div class="photo">
+            <img src="images/photo3.jpeg" alt="Our memory">
+          </div>
+          <div class="photo">
+            <img src="images/photo4.jpeg" alt="Our memory">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reasons">
+      <div class="wrap">
+        <h2 class="section-title">Little things I adore</h2>
+        <p class="sub">Not a ranking. Just a few reminders of why you're so special to me.</p>
+        <div class="reasons">
+          <div class="reason"><b>🌻</b>Your smile</div>
+          <div class="reason"><b>🫶</b>The way you make ordinary days feel special</div>
+          <div class="reason"><b>🧸</b>Your adorable little ways</div>
+          <div class="reason"><b>💬</b>Our random conversations</div>
+          <div class="reason"><b>✨</b>The memories we're making</div>
+          <div class="reason"><b>💗</b>Simply being you</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="last">
+      <div class="wrap">
+        <div class="final-card">
+          <div style="font-size:2.7rem">💗🌷💗</div>
+          <h2 class="section-title" style="margin-top:10px">One last thing…</h2>
+          <p>Ananya, if this little website made you smile, then it did exactly what I wanted it to do.</p>
+          <button class="open-btn" id="surprise">Tap for a tiny surprise ✨</button>
+          <p id="surpriseText" hidden>You're my favourite notification baby. ♡</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>made especially for Ananya · with ♡ and a few too many stickers</footer>
+
+  <script>
+      const openButton = document.getElementById('openLetter');
+      const letter = document.getElementById('letterContent');
+      const song = document.getElementById('loveSong');
+      song.volume = 0.15;
+
+      openButton.addEventListener('click', () => {
+        letter.classList.toggle('show');
+        openButton.textContent = letter.classList.contains('show')
+          ? 'Close your letter ♡'
+          : 'Open your letter ♡';
+
+        if (song.paused) {
+          song.currentTime = 0;
+          song.play().catch(error => {
+            console.log('Music playback was blocked:', error);
+          });
+        }
+      });
+
+      document.getElementById('surprise').addEventListener('click', () => {
+        const message = document.getElementById('surpriseText');
+        message.hidden = !message.hidden;
+
+        for (let i = 0; i < 18; i++) {
+          const heart = document.createElement('span');
+          heart.className = 'heart';
+          heart.textContent = ['💗', '💕', '✨', '🌷'][Math.floor(Math.random() * 4)];
+          heart.style.left = (8 + Math.random() * 84) + 'vw';
+          heart.style.top = (55 + Math.random() * 25) + 'vh';
+          document.body.appendChild(heart);
+          setTimeout(() => heart.remove(), 1900);
+        }
+      });
+  </script>
+</body>
+</html>
